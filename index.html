@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chicken Flame's – Grillhähnchen in Mönchengladbach</title>
+<meta name="description" content="Chicken Flame's in Mönchengladbach: knusprige Grillhähnchen frisch vom Spieß, Fingerfood und Salate. 100% Halal. Volksbadstraße 8, 41065 Mönchengladbach.">
+<meta name="theme-color" content="#0C0906">
+<link rel="canonical" href="https://36ilyas.github.io/chicken-flames/">
+
+<meta property="og:type" content="restaurant">
+<meta property="og:locale" content="de_DE">
+<meta property="og:site_name" content="Chicken Flame's">
+<meta property="og:title" content="Chicken Flame's – Grillhähnchen in Mönchengladbach">
+<meta property="og:description" content="Knusprige Grillhähnchen frisch vom Spieß – täglich für euch in Mönchengladbach. 100% Halal.">
+<meta property="og:image" content="assets/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="assets/favicon.ico" sizes="32x32">
+<link rel="icon" href="assets/favicon.png" type="image/png" sizes="64x64">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+
+<link rel="preload" as="image" href="assets/hero.jpg" media="(min-width: 721px)">
+<link rel="preload" as="image" href="assets/hero-mobile.jpg" media="(max-width: 720px)">
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/anton-400.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/oswald-400.woff2" crossorigin>
+<link rel="stylesheet" href="assets/fonts.css">
+
+<script>
+  // Einblend-Animation nur aktivieren, wenn der Browser sie unterstützt und niemand
+  // "reduzierte Bewegung" eingestellt hat – ohne JS bleiben alle Inhalte sichtbar.
+  if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    document.documentElement.classList.add('js');
+  }
+</script>
+
+<style>
+  :root {
+    --ink: #0C0906;
+    --ink-soft: #1A1208;
+    --cream: #F3EBDD;
+    --gold: #F0A22B;
+    --gold-light: #FFC15E;
+    --line: rgba(243, 235, 221, 0.1);
+    --gold-line: rgba(240, 162, 43, 0.3);
+    --header-h: 82px;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    margin: 0;
+    min-width: 320px;
+    background: var(--ink);
+    color: var(--cream);
+    font-family: 'Oswald', 'Segoe UI', sans-serif;
+    font-weight: 400;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  a { color: var(--gold); text-decoration: none; transition: color .18s ease; }
+  a:hover { color: var(--gold-light); }
+  img { max-width: 100%; display: block; }
+
+  :focus-visible { outline: 2px solid var(--gold-light); outline-offset: 3px; border-radius: 4px; }
+
+  .skip-link {
+    position: absolute; left: 12px; top: -60px; z-index: 100;
+    background: var(--gold); color: var(--ink-soft);
+    padding: 10px 18px; border-radius: 0 0 8px 8px; font-weight: 600;
+    transition: top .2s ease;
+  }
+  .skip-link:focus { top: 0; color: var(--ink-soft); }
+
+  .script { font-family: 'Caveat', cursive; font-weight: 600; color: var(--gold); }
+
+  /* ---------- Header ---------- */
+  .header {
+    position: sticky; top: 0; z-index: 50;
+    display: flex; align-items: center; justify-content: space-between; gap: 24px;
+    padding: 16px 5vw;
+    background: rgba(12, 9, 6, 0.92);
+    border-bottom: 1px solid rgba(240, 162, 43, 0.25);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+  }
+
+  .brand { display: flex; align-items: center; gap: 12px; }
+  .brand__mark { width: 48px; height: 48px; border-radius: 50%; flex: none; }
+  .brand__name {
+    font-family: 'Anton', sans-serif; font-size: 20px;
+    letter-spacing: .08em; color: var(--cream); line-height: 1.15;
+  }
+  .brand__claim { font-family: 'Caveat', cursive; font-weight: 600; font-size: 15px; color: var(--gold); line-height: 1; }
+
+  .nav {
+    display: flex; align-items: center; gap: 28px;
+    font-weight: 500; font-size: 15px; letter-spacing: .1em; text-transform: uppercase;
+  }
+  .nav a { color: var(--cream); }
+  .nav a:hover { color: var(--gold); }
+
+  .btn {
+    display: inline-block; border-radius: 999px;
+    font-family: 'Oswald', sans-serif; font-weight: 600;
+    letter-spacing: .1em; text-transform: uppercase;
+    transition: background-color .18s ease, color .18s ease, border-color .18s ease, transform .18s ease;
+  }
+  .btn:active { transform: translateY(1px); }
+  .btn--gold { background: var(--gold); color: var(--ink-soft); padding: 10px 22px; white-space: nowrap; }
+  .btn--gold:hover { background: var(--gold-light); color: var(--ink-soft); }
+  .btn--lg { padding: 16px 38px; font-size: 17px; }
+  .btn--ghost {
+    border: 2px solid var(--cream); color: var(--cream);
+    padding: 14px 38px; font-size: 17px;
+  }
+  .btn--ghost:hover { border-color: var(--gold); color: var(--gold); }
+
+  /* ---------- Hero ---------- */
+  .hero {
+    position: relative; overflow: hidden;
+    min-height: min(92vh, 900px);
+    display: flex; align-items: center; justify-content: center; text-align: center;
+  }
+  .hero__bg {
+    position: absolute; inset: 0;
+    background-image: url('assets/hero-mobile.jpg');
+    background-size: cover; background-position: center 40%;
+  }
+  @media (min-width: 721px) {
+    .hero__bg { background-image: url('assets/hero.jpg'); }
+  }
+  .hero__scrim {
+    position: absolute; inset: 0;
+    background:
+      radial-gradient(ellipse 70% 55% at 50% 48%, rgba(12,9,6,.55) 0%, rgba(12,9,6,0) 100%),
+      linear-gradient(to bottom, rgba(12,9,6,.6) 0%, rgba(12,9,6,.42) 40%, rgba(12,9,6,.95) 100%);
+  }
+  .hero__inner {
+    position: relative; z-index: 1;
+    padding: 90px 24px; max-width: 860px;
+    display: flex; flex-direction: column; align-items: center; gap: 20px;
+  }
+  .hero__eyebrow { font-size: clamp(26px, 4vw, 40px); }
+  .hero__title {
+    margin: 0; font-family: 'Anton', sans-serif;
+    font-size: clamp(52px, 9vw, 110px); line-height: .95; letter-spacing: .03em;
+    color: var(--cream); text-shadow: 0 4px 30px rgba(0,0,0,.7);
+  }
+  .hero__text {
+    margin: 0; max-width: 520px;
+    font-size: clamp(17px, 2vw, 21px); letter-spacing: .04em;
+    color: rgba(243, 235, 221, .9);
+  }
+  .badges { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+  .badge {
+    border: 1px solid rgba(240, 162, 43, .6); color: var(--gold);
+    padding: 6px 16px; border-radius: 999px;
+    font-size: 13px; letter-spacing: .15em; text-transform: uppercase; font-weight: 600;
+  }
+  .hero__actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; margin-top: 12px; }
+
+  /* ---------- Sections ---------- */
+  .section { padding: 90px 5vw 70px; max-width: 1200px; margin: 0 auto; scroll-margin-top: var(--header-h); }
+  .section__head { text-align: center; margin-bottom: 60px; }
+  .section__eyebrow { font-size: 32px; }
+  .section__title {
+    margin: 6px 0 0; font-family: 'Anton', sans-serif;
+    font-size: clamp(34px, 5vw, 58px); letter-spacing: .05em; color: var(--cream);
+  }
+
+  /* ---------- Speisekarte ---------- */
+  .menu { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 56px 70px; }
+  .menu__group + .menu__group { margin-top: 44px; }
+  .menu__heading {
+    display: flex; justify-content: space-between; align-items: baseline; gap: 16px;
+    margin: 0 0 6px; padding-bottom: 8px;
+    border-bottom: 2px solid rgba(240, 162, 43, .4);
+    font-family: 'Caveat', cursive; font-weight: 700; font-size: 38px; color: var(--gold);
+  }
+  .menu__unit {
+    font-family: 'Oswald', sans-serif; font-weight: 400; font-size: 14px;
+    letter-spacing: .1em; color: rgba(243, 235, 221, .6);
+  }
+  .menu__list { margin: 0; padding: 0; list-style: none; }
+  .menu__item {
+    display: flex; justify-content: space-between; align-items: baseline; gap: 16px;
+    padding: 14px 0; border-bottom: 1px solid var(--line);
+    font-size: 18px; font-weight: 500; letter-spacing: .04em; text-transform: uppercase;
+  }
+  .menu__note { font-size: 13px; text-transform: none; letter-spacing: normal; color: rgba(243, 235, 221, .6); }
+  .menu__price { color: var(--gold); font-weight: 600; white-space: nowrap; }
+  .menu__legal {
+    margin: 50px auto 0; max-width: 640px; text-align: center;
+    font-size: 13px; color: rgba(243, 235, 221, .45); letter-spacing: .03em;
+  }
+
+  /* ---------- Bildband ---------- */
+  .band { position: relative; height: 340px; overflow: hidden; }
+  .band__bg {
+    position: absolute; inset: 0;
+    background-image: url('assets/fingerfood.jpg');
+    background-size: cover; background-position: center 55%;
+  }
+  .band__scrim {
+    position: absolute; inset: 0;
+    background: linear-gradient(to bottom, var(--ink) 0%, rgba(12,9,6,.3) 45%, var(--ink) 100%);
+  }
+  .band__text {
+    position: relative; height: 100%;
+    display: flex; align-items: center; justify-content: center; text-align: center; padding: 0 24px;
+    font-family: 'Caveat', cursive; font-weight: 600;
+    font-size: clamp(30px, 5vw, 52px); color: var(--cream);
+    text-shadow: 0 2px 20px rgba(0, 0, 0, .8);
+  }
+
+  /* ---------- Kontakt ---------- */
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; }
+  .card {
+    display: flex; flex-direction: column; gap: 14px;
+    padding: 32px 28px; border-radius: 14px;
+    border: 1px solid var(--gold-line); background: rgba(240, 162, 43, .05);
+  }
+  .card__title {
+    margin: 0; font-family: 'Anton', sans-serif; font-weight: 400;
+    font-size: 20px; letter-spacing: .1em; color: var(--gold);
+  }
+  .hours { display: flex; flex-direction: column; gap: 10px; margin: 0; font-size: 17px; }
+  .hours__row { display: flex; justify-content: space-between; gap: 12px; }
+  .hours__row dd { margin: 0; font-weight: 600; }
+  .hours__row--closed dd { color: var(--gold); }
+  .card__address { font-size: 17px; line-height: 1.6; font-style: normal; }
+  .card__link { font-weight: 600; letter-spacing: .08em; text-transform: uppercase; font-size: 14px; }
+  .card__phone { font-size: 24px; font-weight: 600; color: var(--cream); }
+  .card__phone:hover { color: var(--gold); }
+
+  /* ---------- Footer ---------- */
+  .footer {
+    border-top: 1px solid rgba(240, 162, 43, .2);
+    padding: 34px 5vw;
+    display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap;
+    font-size: 14px; color: rgba(243, 235, 221, .5);
+  }
+  .footer__claim { font-family: 'Caveat', cursive; font-weight: 600; font-size: 20px; color: var(--gold); }
+  .footer__meta { display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: center; }
+
+  /* ---------- Reveal (nur wenn JS aktiv ist – sonst bleibt alles sichtbar) ---------- */
+  .js .reveal { opacity: 0; transform: translateY(14px); transition: opacity .6s ease, transform .6s ease; }
+  .js .reveal.is-visible { opacity: 1; transform: none; }
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .js .reveal { opacity: 1; transform: none; transition: none; }
+    * { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+  }
+
+  /* ---------- Responsive ---------- */
+  @media (max-width: 860px) {
+    :root { --header-h: 124px; }
+    .header { flex-direction: column; align-items: stretch; gap: 12px; padding: 12px 5vw; }
+    .header__top { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+    .nav { justify-content: center; gap: 22px; font-size: 14px; }
+    .nav .btn--gold { display: none; }
+  }
+  @media (min-width: 861px) {
+    .header__top { display: contents; }
+    .nav__phone-inline { display: none; }
+  }
+  @media (max-width: 520px) {
+    :root { --header-h: 100px; }
+    .section { padding: 64px 6vw 50px; }
+    .section__head { margin-bottom: 42px; }
+    .menu { gap: 44px; }
+    .menu__item { font-size: 16px; }
+    .brand__name { font-size: 17px; }
+    .brand__claim { display: none; }
+    .brand__mark { width: 40px; height: 40px; }
+    .nav { gap: 18px; font-size: 13px; }
+    .nav__phone-inline { font-size: 14px; padding: 9px 16px; }
+    .hero__inner { padding: 70px 20px; }
+    .btn--lg, .btn--ghost { padding: 13px 26px; font-size: 15px; }
+    .band { height: 260px; }
+    .footer { justify-content: center; text-align: center; }
+  }
+</style>
+</head>
+<body>
+<a class="skip-link" href="#speisekarte">Zur Speisekarte springen</a>
+
+<header class="header">
+  <div class="header__top">
+    <a class="brand" href="#top" aria-label="Chicken Flame's – Startseite">
+      <img class="brand__mark" src="assets/logo.png" width="48" height="48" alt="Logo von Chicken Flame's" fetchpriority="high">
+      <span>
+        <span class="brand__name">CHICKEN FLAME'S</span><br>
+        <span class="brand__claim">Winner Winner Chicken Dinner</span>
+      </span>
+    </a>
+    <a class="btn btn--gold nav__phone-inline" href="tel:+491725269096">0172 5269096</a>
+  </div>
+  <nav class="nav" aria-label="Hauptnavigation">
+    <a href="#speisekarte">Speisekarte</a>
+    <a href="#kontakt">Öffnungszeiten</a>
+    <a class="btn btn--gold" href="tel:+491725269096">0172 5269096</a>
+  </nav>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero__bg" role="img" aria-label="Frisch gegrillte Hähnchen vom Spieß"></div>
+    <div class="hero__scrim"></div>
+    <div class="hero__inner">
+      <p class="script hero__eyebrow">Winner Winner Chicken Dinner</p>
+      <h1 class="hero__title" id="hero-title">CHICKEN<br>FLAME'S</h1>
+      <p class="hero__text">Knusprige Grillhähnchen frisch vom Spieß – täglich für euch in Mönchengladbach.</p>
+      <div class="badges">
+        <span class="badge">100% Halal</span>
+        <span class="badge">★★★★★ 5,0 · 147 Rezensionen</span>
+      </div>
+      <div class="hero__actions">
+        <a class="btn btn--gold btn--lg" href="#speisekarte">Zur Speisekarte</a>
+        <a class="btn btn--ghost" href="tel:+491725269096">Jetzt anrufen</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="speisekarte" aria-labelledby="speisekarte-title">
+    <div class="section__head reveal">
+      <p class="script section__eyebrow">frisch &amp; knusprig</p>
+      <h2 class="section__title" id="speisekarte-title">SPEISEKARTE</h2>
+    </div>
+
+    <div class="menu">
+      <div class="reveal">
+        <div class="menu__group">
+          <h3 class="menu__heading">Menüs</h3>
+          <ul class="menu__list">
+            <li class="menu__item"><span>Halbes Hähnchen / Pommes</span><span class="menu__price">9,90 €</span></li>
+            <li class="menu__item"><span>Currywurst / Pommes</span><span class="menu__price">6,90 €</span></li>
+            <li class="menu__item"><span>Schnitzel / Pommes / Krautsalat</span><span class="menu__price">11,50 €</span></li>
+          </ul>
+        </div>
+
+        <div class="menu__group">
+          <h3 class="menu__heading">Speisen</h3>
+          <ul class="menu__list">
+            <li class="menu__item"><span>Halbes Hähnchen</span><span class="menu__price">6,90 €</span></li>
+            <li class="menu__item"><span>Schnitzel <span class="menu__note">(2×100 g)</span></span><span class="menu__price">6,50 €</span></li>
+            <li class="menu__item"><span>Currywurst</span><span class="menu__price">3,80 €</span></li>
+            <li class="menu__item"><span>Pommes</span><span class="menu__price">4,00 €</span></li>
+            <li class="menu__item"><span>Bamischeibe <span class="menu__note">(vegetarisch)</span></span><span class="menu__price">2,90 €</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="reveal">
+        <div class="menu__group">
+          <h3 class="menu__heading"><span>Fingerfood</span><span class="menu__unit">6 STK / 9 STK</span></h3>
+          <ul class="menu__list">
+            <li class="menu__item"><span>Chicken Wings</span><span class="menu__price">5,90 / 7,90 €</span></li>
+            <li class="menu__item"><span>Chicken Nuggets</span><span class="menu__price">4,90 / 6,90 €</span></li>
+            <li class="menu__item"><span>Chili Cheese Nuggets</span><span class="menu__price">5,50 / 7,50 €</span></li>
+            <li class="menu__item"><span>Mozzarella Sticks</span><span class="menu__price">5,90 / 7,50 €</span></li>
+            <li class="menu__item"><span>Onion Rings</span><span class="menu__price">4,50 / 5,50 €</span></li>
+            <li class="menu__item"><span>Chicken Finger</span><span class="menu__price">9,90 €</span></li>
+            <li class="menu__item"><span>Hot Pepper Chicken</span><span class="menu__price">8,90 €</span></li>
+          </ul>
+        </div>
+
+        <div class="menu__group">
+          <h3 class="menu__heading">Salate</h3>
+          <ul class="menu__list">
+            <li class="menu__item"><span>Kartoffelsalat</span><span class="menu__price">3,50 €</span></li>
+            <li class="menu__item"><span>Krautsalat</span><span class="menu__price">3,50 €</span></li>
+            <li class="menu__item"><span>Gurkensalat</span><span class="menu__price">3,50 €</span></li>
+            <li class="menu__item"><span>Coleslaw</span><span class="menu__price">3,50 €</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <p class="menu__legal">Alle Preise inkl. MwSt. Informationen zu Allergenen und Zusatzstoffen erhaltet ihr gerne direkt bei uns vor Ort.</p>
+  </section>
+
+  <section class="band" aria-label="Fingerfood bei Chicken Flame's">
+    <div class="band__bg"></div>
+    <div class="band__scrim"></div>
+    <p class="band__text">Hunger? Unser Chicken klärt das.</p>
+  </section>
+
+  <section class="section" id="kontakt" aria-labelledby="kontakt-title">
+    <div class="section__head reveal">
+      <p class="script section__eyebrow">kommt vorbei</p>
+      <h2 class="section__title" id="kontakt-title">SO FINDET IHR UNS</h2>
+    </div>
+
+    <div class="cards">
+      <div class="card reveal">
+        <h3 class="card__title">ÖFFNUNGSZEITEN</h3>
+        <dl class="hours">
+          <div class="hours__row"><dt>Mo – Fr</dt><dd>12:00 – 20:00 Uhr</dd></div>
+          <div class="hours__row"><dt>Sa – So</dt><dd>14:00 – 20:00 Uhr</dd></div>
+          <div class="hours__row hours__row--closed"><dt>Dienstag</dt><dd>Ruhetag</dd></div>
+        </dl>
+      </div>
+
+      <div class="card reveal">
+        <h3 class="card__title">ADRESSE</h3>
+        <address class="card__address">Volksbadstraße 8<br>41065 Mönchengladbach</address>
+        <a class="card__link" href="https://maps.google.com/?q=Chicken+Flame%27s+Volksbadstra%C3%9Fe+8+41065+M%C3%B6nchengladbach" target="_blank" rel="noopener">Route planen →</a>
+      </div>
+
+      <div class="card reveal">
+        <h3 class="card__title">KONTAKT</h3>
+        <a class="card__phone" href="tel:+491725269096">0172 5269096</a>
+        <a class="card__link" href="https://www.instagram.com/chicken.flames" target="_blank" rel="noopener">Instagram @chicken.flames →</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <p class="footer__claim">Winner Winner Chicken Dinner</p>
+  <div class="footer__meta">
+    <span>© 2026 Chicken Flame's · Volksbadstraße 8, 41065 Mönchengladbach · 100% Halal</span>
+    <a href="impressum.html">Impressum &amp; Datenschutz</a>
+  </div>
+</footer>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "Chicken Flame's",
+  "servesCuisine": "Grillhähnchen",
+  "description": "Knusprige Grillhähnchen frisch vom Spieß, Fingerfood und Salate in Mönchengladbach. 100% Halal.",
+  "image": "assets/og-image.jpg",
+  "telephone": "+49 172 5269096",
+  "priceRange": "€",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Volksbadstraße 8",
+    "postalCode": "41065",
+    "addressLocality": "Mönchengladbach",
+    "addressCountry": "DE"
+  },
+  "sameAs": ["https://www.instagram.com/chicken.flames"],
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Wednesday", "Thursday", "Friday"], "opens": "12:00", "closes": "20:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Saturday", "Sunday"], "opens": "14:00", "closes": "20:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Tuesday", "opens": "00:00", "closes": "00:00" }
+  ]
+}
+</script>
+
+<script>
+  (function () {
+    if (!document.documentElement.classList.contains('js')) return;
+    var items = document.querySelectorAll('.reveal');
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { rootMargin: '0px 0px -10% 0px' });
+    items.forEach(function (el) { io.observe(el); });
+  })();
+</script>
+</body>
+</html>
